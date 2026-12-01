@@ -189,7 +189,7 @@ Nguyên tắc: thao tác hoàn toàn bằng bàn phím, mỗi việc cần tối
 | Bảo mật | Tự che (mask) email, số điện thoại, chuỗi giống API key trước khi gửi lên LLM | Should |
 | Chi phí | Chi phí API ước tính ở mức 60 lần dùng/ngày | Đặt hạn mức tháng, cảnh báo khi đạt 80% |
 | Độ tin cậy | Lỗi API hiển thị rõ nguyên nhân, cho phép thử lại hoặc đổi model | Bắt buộc |
-| Tương thích | macOS 13+ và Windows 10+ | Bắt buộc |
+| Tương thích | macOS 13+, Linux Ubuntu 24+ và Windows 10+, hỗ trợ ngang nhau | Bắt buộc |
 
 **Lưu ý bảo mật quan trọng:** nhiều hợp đồng với khách hàng Nhật có điều khoản bảo mật (NDA) cấm đưa thông tin dự án lên dịch vụ bên ngoài. Trước khi dùng app với dữ liệu thật, người dùng cần kiểm tra chính sách của công ty và khách hàng. Nên chọn nhà cung cấp LLM có cam kết không dùng dữ liệu API để huấn luyện.
 
@@ -218,13 +218,13 @@ Nguyên tắc: thao tác hoàn toàn bằng bàn phím, mỗi việc cần tối
 
 - [ ] Chọn nhà cung cấp LLM chính nào, và model nào cho tác vụ dịch so với viết lại?
 - [ ] Công ty có cho phép dùng cloud LLM với dữ liệu dự án không?
-- [ ] Có cần hỗ trợ Linux không?
+- [x] Có cần hỗ trợ Linux không? Có: Ubuntu 24+, ngang với macOS và Windows.
 - [ ] Có mở mã nguồn app không?
 
 **Kế hoạch phát hành**
 
 1. Tuần 1–2: dựng khung app, hotkey, launcher, đọc/ghi clipboard, gọi LLM với streaming.
 2. Tuần 3: glossary dự án, từ điển dùng chung và fuzzy search, chọn văn phong, bối cảnh viết lại.
-3. Tuần 4: hoàn thiện trạng thái lỗi, cài đặt, đóng gói bản cài cho macOS và Windows; phát hành v0.1 để tự dùng.
+3. Tuần 4: hoàn thiện trạng thái lỗi, cài đặt, đóng gói bản cài cho macOS, Ubuntu và Windows; phát hành v0.1 để tự dùng.
 4. Tuần 5–6: dùng thật, ghi lại các lần phải bấm dịch lại để chỉnh prompt.
 5. Tuần 7–10: v0.2 (template, kiểm tra trước khi gửi, lịch sử, custom command), sau đó v0.3.
