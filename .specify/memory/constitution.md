@@ -1,34 +1,3 @@
-<!--
-Sync Impact Report (temporary; remove before committing)
-
-Version change: 1.0.0 → 1.0.1 (PATCH: backend wording clarified)
-Previous: unfilled template → 1.0.0 (first adoption)
-Sources: docs/prd/PRD.md, CLAUDE.md, frontend/README.md, frontend/package.json
-
-Modified principles: none (all new)
-- I. Confidential Data Stays Protected (NON-NEGOTIABLE)
-- II. Keyboard-First, Uninterrupted Flow
-- III. Performance Budgets Are Requirements
-- IV. Trustworthy Language Output
-- V. Acceptance Criteria Are Proven by Tests
-
-Added sections: Technology & Platform Constraints; Development Workflow & Quality Gates; Governance
-Removed sections: none
-
-Rules that go beyond the PRD (confirm or strike):
-- I: logs, including the local metrics log, contain no user text or API keys.
-- IV: model output cannot be assumed to honor the glossary, so the app verifies it.
-- V: automated tests for acceptance criteria and a regression test for each bug fix.
-  The PRD sets no testing policy. Test-first order is not mandated.
-- Workflow: an ADR in docs/adr/ for decisions that are costly to reverse.
-- Governance: no recorded exceptions to the MUST rules in Principle I.
-
-Desktop backend: Wails 3 with Go, confirmed by the project owner.
-
-Follow-up TODOs: no placeholders deferred. Open PRD questions are listed under
-Technology & Platform Constraints.
--->
-
 # BrSE Toolkit Constitution
 
 ## Core Principles
