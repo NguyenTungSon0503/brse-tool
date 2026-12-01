@@ -1,0 +1,58 @@
+/* BrSE Toolkit — màu và bóng, theo tokens.json của design system. */
+:root {
+  color-scheme: light;
+  --paper: #eef0ec;
+  --surface: #ffffff;
+  --sunken: #f1f3ef;
+  --line: #d8dce4;
+  --ink: #142033;
+  --ink-muted: #525c6b;
+  --ink-faint: #6e7785;
+  --ai: #23477d;
+  --ai-hover: #1b3965;
+  --ai-ink: #ffffff;
+  --ai-soft: #e4ecf7;
+  --ai-text: #1e3f70;
+  --focus: #3b78d4;
+  --tone-sonkei: #1a2b4c;
+  --tone-teinei: #2f6ca3;
+  --tone-casual: #7cc0cf;
+  --wakatake: #2c7653;
+  --wakatake-soft: #dff0e6;
+  --yamabuki: #e2a82a;
+  --yamabuki-soft: #fbebc2;
+  --yamabuki-ink: #6b4a00;
+  --shu: #b23a2e;
+  --shu-soft: #f8e1de;
+  --elevation-window: 0 24px 64px -12px rgba(20,32,51,0.28), 0 2px 6px rgba(20,32,51,0.08);
+  --elevation-raise: 0 1px 2px rgba(20,32,51,0.12);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0c1422;
+  --surface: #16233a;
+  --sunken: #0f1a2c;
+  --line: #2a3a55;
+  --ink: #e9eef5;
+  --ink-muted: #a3aec0;
+  --ink-faint: #8592a6;
+  --ai: #8db3e8;
+  --ai-hover: #a6c4ee;
+  --ai-ink: #0c1422;
+  --ai-soft: #1f3254;
+  --ai-text: #b9d0f2;
+  --focus: #8db3e8;
+  --tone-sonkei: #3f5f99;
+  --tone-teinei: #4f8cc4;
+  --tone-casual: #8fd0de;
+  --wakatake: #6ccb9c;
+  --wakatake-soft: #173a2a;
+  --yamabuki: #f0c15a;
+  --yamabuki-soft: #4a3b12;
+  --yamabuki-ink: #f6d68a;
+  --shu: #f29486;
+  --shu-soft: #45201c;
+  --elevation-window: 0 24px 64px -8px rgba(0,0,0,0.6), 0 0 0 1px rgba(141,179,232,0.08);
+  --elevation-raise: 0 1px 2px rgba(0,0,0,0.5);
+}

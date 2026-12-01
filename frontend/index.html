@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BrSE Toolkit</title>
+    <script>
+      // Đặt theme trước khi vẽ để không nháy màu. ?theme=light|dark để ép theme.
+      (function () {
+        var forced = new URLSearchParams(location.search).get("theme");
+        var mq = matchMedia("(prefers-color-scheme: dark)");
+        function apply() { document.documentElement.dataset.theme = forced || (mq.matches ? "dark" : "light"); }
+        apply();
+        mq.addEventListener("change", apply);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
